@@ -1,0 +1,6 @@
+[submodule "waldo-backend"]
+	path = waldo-backend
+	url = ./waldo-backend
+[submodule "waldo-frontend"]
+	path = waldo-frontend
+	url = ./waldo-frontend
